@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Hash Table
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
 | [1025-divisor-game](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/1025-divisor-game) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Brainteaser
 |  |
