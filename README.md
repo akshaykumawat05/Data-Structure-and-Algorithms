@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Hash Table
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Union-Find
 |  |
 | ------- |
