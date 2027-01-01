@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0001-two-sum) |
 | [0016-3sum-closest](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0016-3sum-closest) |
+| [0053-maximum-subarray](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0136-single-number](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0136-single-number) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0053-maximum-subarray) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
 | [1025-divisor-game](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/1025-divisor-game) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0191-number-of-1-bits) |
 ## Backtracking
