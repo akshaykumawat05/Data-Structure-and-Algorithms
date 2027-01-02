@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0016-3sum-closest) |
 | [0053-maximum-subarray](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0078-subsets) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0016-3sum-closest) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0016-3sum-closest) |
 | [0169-majority-element](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0229-majority-element-ii) |
