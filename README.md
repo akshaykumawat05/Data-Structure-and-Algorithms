@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0018-4sum) |
+| [0031-next-permutation](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0018-4sum) |
+| [0031-next-permutation](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0031-next-permutation) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/akshaykumawat05/Data-Structure-and-Algorithms/tree/master/0202-happy-number) |
